@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colony Counter for Android: count Petri dish colonies from a photo, offline</title>
+<meta name="description" content="Colony counter app for Android: count the colonies on a Petri dish from a photo, fix the marks by hand and get CFU/mL. Works offline, no account. Free: 5 automatic counts a day.">
+<link rel="canonical" href="https://malow007.github.io/colony-counter-offline/">
+<link rel="alternate" hreflang="en" href="https://malow007.github.io/colony-counter-offline/">
+<link rel="alternate" hreflang="es" href="https://malow007.github.io/colony-counter-offline/es/">
+<link rel="alternate" hreflang="x-default" href="https://malow007.github.io/colony-counter-offline/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Colony counter for Android: count Petri dish colonies from a photo, offline">
+<meta property="og:description" content="Count agar plate colonies on your phone and get CFU/mL. Your photos are never uploaded.">
+<meta property="og:url" content="https://malow007.github.io/colony-counter-offline/">
+<meta property="og:image" content="https://malow007.github.io/colony-counter-offline/img/count-en.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="store.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="">Colony Counter Offline</a>
+  <nav><a href="./" aria-current="page">Home</a><a href="https://airgapscribe.com/platetally/privacy.html">Privacy</a><a href="es/" lang="es" hreflang="es">Español</a></nav>
+</div></header>
+<main><div class="wrap">
+  <h1>Colony counter for Android: count Petri dish colonies from a photo, offline.</h1>
+  <p class="lead">Take a photo of an agar plate, drag a circle onto its edge and tap Count. Every colony gets a mark, you fix the ones it got wrong with a tap, and the app works out CFU/mL. It all runs on your phone: no internet, no account, no uploads.</p>
+  <p class="cta-row"><a class="cta" href="https://play.google.com/store/apps/details?id=cl.malow.platetally&amp;referrer=utm_source%3Dsite_cc">Get it on Google Play</a><a href="#plans">Free and Pro plans</a></p>
+  <p class="meta">Free: unlimited counting by hand and 5 automatic counts a day. Pro, unlimited automatic counts and CSV export: USD 2.99 a month or USD 19.99 a year.</p>
+
+  <div class="phones">
+    <figure class="shot">
+      <img src="img/count-en.png" width="540" height="1170" alt="Colony Counter Offline after counting a plate: each colony marked with a green ring, 73 colonies and 7.3 × 10⁴ CFU/mL, with sensitivity, dilution and volume below.">
+      <figcaption>An automatic count: 73 colonies and CFU/mL. The plate is a test image drawn for this screenshot.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="img/saved-en.png" width="540" height="1170" loading="lazy" alt="The home screen with buttons to take a photo or pick one from the gallery, the automatic counts left today and a saved plate with its count.">
+      <figcaption>Take a photo or pick one from the gallery. Saved plates keep their count and CFU/mL.</figcaption>
+    </figure>
+  </div>
+
+  <h2>How to count colonies with your phone</h2>
+  <ol class="steps">
+    <li>Install Colony Counter Offline from Google Play. There is no account to create.</li>
+    <li>Take a photo of the plate, or pick one you already have from the gallery.</li>
+    <li>Drag the circle onto the edge of the plate. The app looks only inside it and skips the glass rim.</li>
+    <li>Tap Count. Each colony gets one mark and the total appears in large type. Move the sensitivity if faint colonies are missed or specks are counted.</li>
+    <li>Fix the count by hand: tap a mark to remove it, tap a missed colony to add it.</li>
+    <li>Enter the dilution and the plated volume to get CFU/mL, then save the plate with a name.</li>
+  </ol>
+  <p>You can also count a whole plate by hand, tapping each colony, with no daily limit.</p>
+
+  <h2>What it counts well</h2>
+  <ul class="checks">
+    <li>Colonies lighter, darker or of a different color than the agar, on dark, light and blood agar.</li>
+    <li>Colonies of mixed sizes, and pairs of colonies that touch.</li>
+    <li>Plates with uneven lighting: the background is measured locally, not as one value.</li>
+  </ul>
+
+  <h2>What it doesn't do (yet)</h2>
+  <ul class="checks">
+    <li>The count is an estimate. Review the marks before you put the number in a report. When it finds large merged patches, it warns you that the number is an estimate.</li>
+    <li>Touching colonies of different colors, where one covers part of the other, may count as one. Streaked or confluent growth gives only a rough number.</li>
+    <li>Very small colonies can be missed when the plate takes up only a small part of the photo: fill the frame with the plate.</li>
+    <li>No counting by sectors or grid, no magnifier, no colony types, no Petrifilm, one plate per photo. Android only, no iPhone version.</li>
+    <li>It is not a medical device and is not meant for clinical diagnosis.</li>
+  </ul>
+
+  <h2>Your photos stay on your phone</h2>
+  <p>Counting runs on the phone itself, so it works in a lab without Wi-Fi and your plate photos are never uploaded. There is no account, no sign-in and no ads, and saved plates are stored only on your phone. The app connects to Google Play only for the Pro subscription. The details are in the <a href="https://airgapscribe.com/platetally/privacy.html">privacy policy</a>.</p>
+
+  <h2 id="plans">Free and Pro</h2>
+  <table class="plans">
+    <thead><tr><th></th><th>Free</th><th>Pro</th></tr></thead>
+    <tbody>
+      <tr><td>Count by hand</td><td>Unlimited</td><td>Unlimited</td></tr>
+      <tr><td>Automatic counts</td><td>5 a day</td><td>Unlimited</td></tr>
+      <tr><td>Save plates with CFU/mL</td><td>Yes</td><td>Yes</td></tr>
+      <tr><td>Export saved plates to CSV</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Price</td><td>USD 0, forever</td><td>USD 2.99 a month or USD 19.99 a year</td></tr>
+    </tbody>
+  </table>
+  <p class="meta">Pro is a subscription billed by Google Play, shown in your local currency, and you cancel it in Google Play. Counting the same photo again does not use another automatic count.</p>
+
+  <h2>Questions</h2>
+  <h3>Does it need an internet connection?</h3>
+  <p>No. Counting, saving and exporting work offline. Only buying or restoring Pro goes through Google Play.</p>
+  <h3>How accurate is the automatic count?</h3>
+  <p>On a real photo of a plate with 81 colonies counted by hand, it counted 79 to 82, depending on where the circle was placed. Crowded, streaked or reflective plates are harder, which is why every mark can be fixed with a tap.</p>
+  <h3>Which phones does it run on?</h3>
+  <p>Android 7.0 or later. The app is in English and Spanish.</p>
+
+  <div class="end">
+    <p><a class="cta" href="https://play.google.com/store/apps/details?id=cl.malow.platetally&amp;referrer=utm_source%3Dsite_cc">Get it on Google Play</a></p>
+    <p class="meta">Free to start. No account, no uploads. Support: support@airgapscribe.com</p>
+  </div>
+</div></main>
+<footer><div class="wrap">
+  <span>© 2026 Malow Software</span>
+  <span><a href="https://airgapscribe.com/platetally/privacy.html">Privacy</a> · <a href="es/" hreflang="es">Español</a></span>
+</div></footer>
+</body>
+</html>
